@@ -51,5 +51,13 @@ class Program
         var wynik = SitoEratostenesa(100);
         Console.WriteLine(string.Join(", ", wynik));
     }
+    /*******************************************************
+     nazwa funkcji: Main
+     parametry wejściowe: brak
+     wartość zwracana: void
+     informacje: Funkcja główna programu. Wywołuje funkcję SitoEratostenesa z argumentem 100
+                  i wypisuje wynik (liczby pierwsze mniejsze niż 100) w konsoli.
+     autor: Kamil Szat
+    *******************************************************/
 }
 
